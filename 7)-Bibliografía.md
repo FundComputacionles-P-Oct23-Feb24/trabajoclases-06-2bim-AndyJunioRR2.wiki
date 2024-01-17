@@ -2,10 +2,12 @@
 
 ### 2) Capítulo 3. Versiones de Debian. (s/f). Debian.org. Recuperado el 16 de enero de 2024, de https://www.debian.org/doc/manuals/project-history/releases.es.html
 
-###
+### 3) Wikipedia contributors. (s/f-a). Anexo:Versiones de Ubuntu. Wikipedia, The Free Encyclopedia. https://es.wikipedia.org/w/index.php?title=Anexo:Versiones_de_Ubuntu&oldid=157223353
  
 ### 4) Wikipedia contributors. (s/f). macOS. Wikipedia, The Free Encyclopedia. https://es.wikipedia.org/w/index.php?title=MacOS&oldid=156821499
+
 ### 
+
 ### 6) Rocío, G. R. (2020, abril 16). ¿Qué es iOS? Todo sobre el sistema operativo de Apple. ADSLZone. https://www.adslzone.net/reportajes/software/que-es-ios/
 
 
